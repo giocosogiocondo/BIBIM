@@ -29,13 +29,6 @@ Copy the two JSON examples in `configs/` to `backend.local.json` and `pipeline.l
 
 We evaluated BIBIM on the split tset of; [IFC-Bench v2 dataset on Hugging Face](https://huggingface.co/datasets/sylvainHellin/ifc-bench). Models and questions could be found here
 
-### Question-level results
-
-| File | Scope | Contents |
-|---|---|---|
-| [main_514.csv](results/main_514.csv) | All 514 test questions | Question, reference answer, selected View groups, generated SQL, execution status, SQL input tokens, final answer, judgment, four criterion ratings, judge rationale, latency and evidence scope |
-| [oracle_377.csv](results/oracle_377.csv) | 377 questions answerable through the semantic Views | Top-3 coverage, View groups and paired final-answer verdicts for Top-3 and revised Oracle selection (Table 11) |
-
 **Main evaluation.** Final-answer accuracy was **231/514 (44.94%)**. All four criteria had to be rated Yes. The denominator includes 229 incorrect answers, 47 abstentions and 7 generation errors. SQL executed on 486 questions, including one truncated result.
 
 
