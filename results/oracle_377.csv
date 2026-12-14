@@ -1,0 +1,378 @@
+﻿id,project,model,top3_covered,top3_groups,oracle_groups,top3_verdict,oracle_verdict,top3_correct,oracle_correct
+1,4351,arc,1,View_Project | View_Site | View_Door,View_Project,correct,correct,1,1
+3,4351,arc,1,View_Space | View_BuildingStorey | View_Door,View_Space,correct,correct,1,1
+7,4351,arc,1,View_BuildingStorey | View_BuildingElementProxy | View_Covering,View_BuildingStorey,correct,correct,1,1
+8,4351,arc,1,View_Door | View_Site | View_Wall,View_Door,correct,correct,1,1
+9,4351,arc,1,View_Window | View_OpeningElement | View_Wall,View_Window,correct,correct,1,1
+16,4351,arc,1,View_Wall | View_Railing | View_FlowTerminal,View_Wall,wrong,wrong,0,0
+20,4351,arc,1,View_Wall | View_Railing | View_Space,View_Wall,correct,correct,1,1
+28,4351,arc,1,View_Stair | View_StairFlight | View_BuildingElementProxy,View_Stair,correct,correct,1,1
+29,4351,arc,1,View_Slab | View_Project | View_Window,View_Slab,wrong,wrong,0,0
+31,4351,arc,1,View_Wall | View_StairFlight | View_FurnishingElement,View_Wall,wrong,correct,0,1
+40,4351,arc,1,View_BuildingElementProxy | View_FlowTerminal | View_Building,View_BuildingElementProxy | View_FlowTerminal,correct,correct,1,1
+43,4351,arc,1,View_FurnishingElement | View_BuildingElementProxy | View_Building,View_BuildingElementProxy,wrong,wrong,0,0
+45,ac20,arc,1,View_Building | View_Project | View_Slab,View_Building,wrong,wrong,0,0
+46,ac20,arc,1,View_Project | View_Building | View_Space,View_Project,correct,correct,1,1
+47,ac20,arc,0,View_Building | View_Project | View_Space,View_BuildingStorey | View_Slab | View_Space,wrong,wrong,0,0
+49,ac20,arc,1,View_Space | View_Project | View_OpeningElement,View_Space,abstained,wrong,0,0
+52,ac20,arc,1,View_Space | View_Column | View_Annotation,View_Space,wrong,wrong,0,0
+53,ac20,arc,1,View_Space | View_BuildingStorey | View_Annotation,View_Space | View_BuildingStorey | View_Annotation,correct,correct,1,1
+56,ac20,arc,1,View_Door | View_Building | View_BuildingStorey,View_Door,correct,correct,1,1
+58,ac20,arc,1,View_Door | View_Slab | View_Space,View_Door,correct,correct,1,1
+59,ac20,arc,1,View_Window | View_OpeningElement | View_Stair,View_Window,correct,correct,1,1
+60,ac20,arc,1,View_Window | View_BuildingStorey | View_Stair,View_Window,correct,correct,1,1
+61,ac20,arc,1,View_Window | View_Site | View_Door,View_Window,correct,correct,1,1
+63,ac20,arc,1,View_Wall | View_Building | View_Railing,View_Wall,correct,correct,1,1
+66,ac20,arc,1,View_Wall | View_Building | View_Door,View_Wall,correct,correct,1,1
+68,ac20,arc,1,View_Wall | View_Column | View_FurnishingElement,View_Wall,correct,correct,1,1
+70,ac20,arc,1,View_Wall | View_OpeningElement | View_Project,View_Wall,correct,correct,1,1
+71,ac20,arc,1,View_Wall | View_Railing | View_Building,View_Wall,correct,correct,1,1
+72,ac20,arc,1,View_Space | View_BuildingStorey | View_Site,View_Space | View_BuildingStorey | View_Site,correct,correct,1,1
+75,ac20,arc,1,View_FurnishingElement | View_Space | View_Site,View_FurnishingElement,wrong,wrong,0,0
+78,ac20,arc,1,View_Stair | View_Site | View_Space,View_Stair,wrong,wrong,0,0
+81,ac20,arc,1,View_Space | View_OpeningElement | View_Slab,View_Space,correct,correct,1,1
+84,ac20,arc,0,View_Building | View_Project | View_Column,View_Column | View_Slab | View_Wall,wrong,wrong,0,0
+88,ac20,arc,1,View_Slab | View_Site | View_OpeningElement,View_Slab,correct,correct,1,1
+94,dental_clinic,arc,1,View_Wall | View_Covering | View_Door,View_Wall,correct,correct,1,1
+95,dental_clinic,arc,1,View_Space | View_Building | View_Railing,View_Space,correct,correct,1,1
+96,dental_clinic,arc,1,View_Space | View_BuildingStorey | View_Railing,View_Space,correct,correct,1,1
+97,dental_clinic,arc,1,View_Space | View_Site | View_BuildingStorey,View_Space | View_Site | View_BuildingStorey,correct,correct,1,1
+100,dental_clinic,arc,1,View_Space | View_Member | View_BuildingStorey,View_Space,wrong,wrong,0,0
+104,dental_clinic,arc,1,View_Space | View_OpeningElement | View_StairFlight,View_Space,correct,correct,1,1
+110,dental_clinic,arc,1,View_Covering | View_Wall | View_Site,View_Wall,wrong,correct,0,1
+118,dental_clinic,arc,1,View_BuildingStorey | View_Window | View_Building,View_BuildingStorey,correct,correct,1,1
+119,dental_clinic,arc,1,View_Window | View_Slab | View_BuildingStorey,View_Window,correct,correct,1,1
+123,dental_clinic,arc,1,View_Window | View_OpeningElement | View_FlowTerminal,View_Window,correct,correct,1,1
+124,dental_clinic,arc,1,View_Door | View_Member | View_Window,View_Door,correct,correct,1,1
+132,dental_clinic,str,1,View_Column | View_Beam | View_Building,View_Column,correct,correct,1,1
+134,dental_clinic,str,1,View_Footing | View_Wall | View_Slab,View_Footing | View_Wall,correct,correct,1,1
+135,dental_clinic,str,1,View_Footing | View_Stair | View_Ramp,View_Footing,correct,correct,1,1
+136,digital_hub,arc,0,View_Building | View_Site | View_Project,View_Building | View_Project | View_Site | View_Space,wrong,wrong,0,0
+138,digital_hub,arc,1,View_Project | View_Window | View_Plate,View_Project,wrong,wrong,0,0
+142,digital_hub,arc,1,View_Space | View_Wall | View_CurtainWall,View_Space,wrong,correct,0,1
+143,digital_hub,arc,1,View_Space | View_Column | View_Beam,View_Space,correct,correct,1,1
+147,digital_hub,arc,1,View_Window | View_Column | View_Building,View_Window,correct,correct,1,1
+152,digital_hub,arc,1,View_BuildingStorey | View_Space | View_Covering,View_Space,wrong,correct,0,1
+153,digital_hub,arc,1,View_Wall | View_Railing | View_Door,View_Wall,wrong,wrong,0,0
+157,digital_hub,arc,1,View_Wall | View_StairFlight | View_Project,View_Wall,correct,correct,1,1
+159,digital_hub,arc,1,View_Wall | View_Stair | View_Railing,View_Wall,correct,correct,1,1
+162,digital_hub,arc,1,View_Door | View_Project | View_BuildingStorey,View_Door,wrong,wrong,0,0
+164,digital_hub,arc,1,View_Stair | View_Roof | View_BuildingElementProxy,View_Stair,correct,correct,1,1
+166,digital_hub,arc,1,View_Covering | View_CurtainWall | View_Column,View_Covering,correct,correct,1,1
+167,digital_hub,arc,1,View_Railing | View_Slab | View_Building,View_Railing,correct,correct,1,1
+168,digital_hub,arc,1,View_Space | View_Covering | View_Stair,View_Space,correct,correct,1,1
+169,digital_hub,arc,1,View_Space | View_Roof | View_Door,View_Space,wrong,wrong,0,0
+182,digital_hub,arc,1,View_Column | View_Building | View_Wall,View_Column,wrong,correct,0,1
+183,digital_hub,arc,1,View_Member | View_Project | View_Stair,View_Member,correct,correct,1,1
+184,digital_hub,arc,1,View_Roof | View_Project | View_Space,View_Roof,correct,correct,1,1
+204,digital_hub,heating,1,View_Valve | View_Site | View_BuildingStorey,View_Valve,correct,correct,1,1
+205,digital_hub,heating,1,View_Sensor | View_Valve | View_System,View_Sensor,wrong,wrong,0,0
+206,digital_hub,heating,1,View_SpaceHeater | View_UnitaryEquipment | View_Pump,View_SpaceHeater,correct,correct,1,1
+209,digital_hub,heating,1,View_UnitaryEquipment | View_Pump | View_Valve,View_UnitaryEquipment | View_Pump | View_Valve,correct,correct,1,1
+215,digital_hub,plumbing,1,View_PipeFitting | View_FlowMeter | View_UnitaryEquipment,View_PipeFitting,wrong,wrong,0,0
+216,digital_hub,plumbing,1,View_Valve | View_OpeningElement | View_Building,View_Valve | View_OpeningElement | View_Building,correct,correct,1,1
+217,digital_hub,plumbing,1,View_SanitaryTerminal | View_Site | View_Building,View_SanitaryTerminal,wrong,correct,0,1
+218,digital_hub,plumbing,1,View_UnitaryEquipment | View_PipeSegment | View_Site,View_UnitaryEquipment,correct,correct,1,1
+219,digital_hub,plumbing,1,View_WasteTerminal | View_SanitaryTerminal | View_PipeFitting,View_WasteTerminal,wrong,wrong,0,0
+220,digital_hub,plumbing,1,View_Filter | View_BuildingStorey | View_Building,View_Filter,wrong,wrong,0,0
+221,digital_hub,plumbing,1,View_System | View_PipeFitting | View_SanitaryTerminal,View_System,correct,correct,1,1
+223,digital_hub,plumbing,1,View_BuildingStorey | View_SanitaryTerminal | View_PipeSegment,View_BuildingStorey | View_SanitaryTerminal,wrong,wrong,0,0
+224,digital_hub,plumbing,0,View_BuildingStorey | View_Project | View_Site,View_SanitaryTerminal | View_UnitaryEquipment | View_WasteTerminal,wrong,wrong,0,0
+225,digital_hub,ventilation,1,View_System | View_Project | View_Humidifier,View_System,wrong,wrong,0,0
+226,digital_hub,ventilation,1,View_DuctSegment | View_Site | View_BuildingStorey,View_DuctSegment,wrong,wrong,0,0
+228,digital_hub,ventilation,1,View_DuctFitting | View_DuctSilencer | View_Damper,View_DuctFitting,wrong,wrong,0,0
+229,digital_hub,ventilation,1,View_AirTerminal | View_BuildingStorey | View_Filter,View_AirTerminal,wrong,wrong,0,0
+231,digital_hub,ventilation,1,View_Fan | View_Filter | View_DistributionPort,View_Fan,correct,correct,1,1
+234,digital_hub,ventilation,1,View_AirToAirHeatRecovery | View_Site | View_DuctFitting,View_AirToAirHeatRecovery,correct,correct,1,1
+235,digital_hub,ventilation,1,View_System | View_BuildingStorey | View_AirTerminal,View_System,correct,correct,1,1
+236,digital_hub,ventilation,1,View_DuctSegment | View_Humidifier | View_DuctFitting,View_DuctSegment | View_Humidifier | View_DuctFitting,correct,correct,1,1
+239,duplex,arc,1,View_Space | View_BuildingStorey | View_Door,View_Space,correct,correct,1,1
+244,duplex,arc,1,View_BuildingStorey | View_Covering | View_Building,View_BuildingStorey,correct,correct,1,1
+246,duplex,arc,1,View_Door | View_Space | View_Window,View_Door | View_Space | View_Window,correct,correct,1,1
+247,duplex,arc,1,View_Wall | View_FurnishingElement | View_Site,View_Wall,correct,correct,1,1
+249,duplex,arc,1,View_Slab | View_FurnishingElement | View_Door,View_Slab,wrong,correct,0,1
+251,duplex,arc,1,View_Wall | View_Member | View_OpeningElement,View_Wall,correct,correct,1,1
+270,duplex,arc,1,View_Footing | View_Slab | View_Window,View_Footing,wrong,wrong,0,0
+274,duplex,arc,1,View_Door | View_OpeningElement | View_Wall,View_Door,correct,correct,1,1
+279,duplex,arc,1,View_Space | View_Covering | View_Roof,View_Space,correct,correct,1,1
+285,duplex,arc,1,View_Space | View_Slab | View_Stair,View_Space,correct,correct,1,1
+289,duplex,mep,1,View_FlowSegment | View_Space | View_FlowTerminal,View_FlowSegment | View_Space | View_FlowTerminal,correct,correct,1,1
+292,duplex,mep,1,View_EnergyConversionDevice | View_FlowFitting | View_FlowController,View_EnergyConversionDevice,correct,correct,1,1
+307,ettenheim_gis,city,1,View_Project | View_Wall | View_FlowTerminal,View_Project,wrong,wrong,0,0
+308,ettenheim_gis,city,1,View_Building | View_TransportElement | View_Slab,View_Building,correct,correct,1,1
+310,ettenheim_gis,city,1,View_Door | View_OpeningElement | View_Wall,View_Building,wrong,wrong,0,0
+313,ettenheim_gis,city,1,View_Building | View_Project | View_Site,View_Building,wrong,wrong,0,0
+316,ettenheim_gis,city,1,View_TransportElement | View_Site | View_Stair,View_TransportElement | View_Site | View_Stair,correct,correct,1,1
+320,ettenheim_gis,city,1,View_OpeningElement | View_Window | View_TransportElement,View_OpeningElement | View_Window,wrong,wrong,0,0
+332,fantasy_hotel_1,arc,1,View_Space | View_Stair | View_Project,View_Space,wrong,wrong,0,0
+333,fantasy_hotel_1,arc,1,View_Space | View_Site | View_Plate,View_Space | View_Site | View_Plate,correct,correct,1,1
+337,fantasy_hotel_1,arc,1,View_Door | View_SystemFurnitureElement | View_Member,View_Door,correct,correct,1,1
+339,fantasy_hotel_1,arc,1,View_CurtainWall | View_Wall | View_OpeningElement,View_CurtainWall,correct,correct,1,1
+340,fantasy_hotel_1,arc,1,View_Window | View_Column | View_OpeningElement,View_Window,correct,correct,1,1
+341,fantasy_hotel_1,arc,1,View_Wall | View_DistributionPort | View_Furniture,View_Wall,correct,correct,1,1
+345,fantasy_hotel_1,arc,1,View_Wall | View_Beam | View_Railing,View_Wall,correct,correct,1,1
+349,fantasy_hotel_1,arc,1,View_Furniture | View_SystemFurnitureElement | View_BuildingElementProxy,View_Furniture,correct,correct,1,1
+352,fantasy_hotel_1,arc,1,View_Space | View_Door | View_DistributionPort,View_Space,wrong,wrong,0,0
+358,fantasy_hotel_1,arc,1,View_Column | View_SystemFurnitureElement | View_Door,View_Column,correct,correct,1,1
+359,fantasy_hotel_1,arc,1,View_Column | View_BuildingStorey | View_Beam,View_Column,correct,correct,1,1
+360,fantasy_hotel_1,arc,1,View_Slab | View_Plate | View_BuildingElementProxy,View_Slab,wrong,wrong,0,0
+364,fantasy_hotel_1,arc,1,View_LightFixture | View_Group | View_Slab,View_LightFixture,correct,correct,1,1
+371,fantasy_office_building_1,arc,1,View_Space | View_Beam | View_BuildingStorey,View_Space,correct,correct,1,1
+372,fantasy_office_building_1,arc,1,View_BuildingStorey | View_Wall | View_Slab,View_Space,correct,correct,1,1
+374,fantasy_office_building_1,arc,1,View_Space | View_Building | View_OpeningElement,View_Space | View_Building | View_OpeningElement,correct,correct,1,1
+379,fantasy_office_building_1,arc,1,View_Space | View_OpeningElement | View_Beam,View_Space,wrong,correct,0,1
+380,fantasy_office_building_1,arc,1,View_Furniture | View_BuildingStorey | View_BuildingElementProxy,View_Furniture,correct,correct,1,1
+383,fantasy_office_building_1,arc,1,View_Window | View_Stair | View_Member,View_Window,correct,correct,1,1
+388,fantasy_office_building_1,arc,1,View_Wall | View_FlowTerminal | View_Member,View_Wall,correct,correct,1,1
+389,fantasy_office_building_1,arc,1,View_Wall | View_Furniture | View_CurtainWall,View_Wall,correct,correct,1,1
+390,fantasy_office_building_1,arc,1,View_Wall | View_Group | View_Member,View_Wall,correct,correct,1,1
+391,fantasy_office_building_1,arc,0,View_Building | View_Site | View_Stair,View_Space,abstained,correct,0,1
+392,fantasy_office_building_1,arc,1,View_CurtainWall | View_Wall | View_Site,View_CurtainWall,correct,correct,1,1
+395,fantasy_office_building_1,arc,1,View_Space | View_Furniture | View_BuildingStorey,View_Space,wrong,correct,0,1
+406,fantasy_office_building_2,arc,1,View_Space | View_BuildingStorey | View_Roof,View_Space,wrong,correct,0,1
+410,fantasy_office_building_2,arc,1,View_BuildingStorey | View_Slab | View_Building,View_BuildingStorey,wrong,wrong,0,0
+411,fantasy_office_building_2,arc,0,View_Stair | View_Site | View_OpeningElement,View_Stair | View_StairFlight,wrong,wrong,0,0
+413,fantasy_office_building_2,arc,1,View_Space | View_BuildingStorey | View_Stair,View_Space,abstained,wrong,0,0
+414,fantasy_office_building_2,arc,1,View_Furniture | View_Railing | View_Roof,View_Furniture,correct,correct,1,1
+417,fantasy_office_building_2,arc,1,View_Window | View_StairFlight | View_Member,View_Window,wrong,wrong,0,0
+421,fantasy_office_building_2,arc,1,View_Wall | View_Space | View_OpeningElement,View_Wall,wrong,wrong,0,0
+422,fantasy_office_building_2,arc,1,View_Wall | View_Member | View_Project,View_Wall,correct,correct,1,1
+423,fantasy_office_building_2,arc,1,View_Wall | View_BuildingStorey | View_Roof,View_Wall,wrong,abstained,0,0
+430,fantasy_office_building_2,arc,1,View_Slab | View_Stair | View_Plate,View_Slab,correct,correct,1,1
+433,fantasy_office_building_2,arc,1,View_Column | View_Railing | View_Building,View_Column,correct,correct,1,1
+434,fantasy_office_building_2,arc,1,View_Roof | View_BuildingElementProxy | View_Project,View_Roof | View_BuildingElementProxy | View_Project,correct,correct,1,1
+438,fantasy_office_building_3,arc,0,View_BuildingStorey | View_Stair | View_Furniture,View_BuildingStorey | View_Space,abstained,wrong,0,0
+439,fantasy_office_building_3,arc,1,View_Space | View_Project | View_Plate,View_Space,correct,correct,1,1
+441,fantasy_office_building_3,arc,1,View_Space | View_Member | View_FlowTerminal,View_Space,correct,correct,1,1
+442,fantasy_office_building_3,arc,1,View_Space | View_StairFlight | View_OpeningElement,View_Space,correct,correct,1,1
+446,fantasy_office_building_3,arc,0,View_Stair | View_Wall | View_StairFlight,View_Space | View_Stair | View_StairFlight,wrong,wrong,0,0
+449,fantasy_office_building_3,arc,1,View_Furniture | View_Railing | View_Beam,View_Furniture,correct,correct,1,1
+453,fantasy_office_building_3,arc,1,View_Window | View_Beam | View_Slab,View_Window,wrong,wrong,0,0
+454,fantasy_office_building_3,arc,1,View_Wall | View_OpeningElement | View_Furniture,View_Wall,correct,correct,1,1
+465,fantasy_office_building_3,arc,1,View_Slab | View_Plate | View_Building,View_Slab,wrong,wrong,0,0
+469,fantasy_office_building_3,arc,1,View_Column | View_Space | View_Project,View_Column,wrong,correct,0,1
+470,fantasy_residential_building_1,arc,1,View_Project | View_Site | View_Building,View_Project | View_Site,correct,correct,1,1
+471,fantasy_residential_building_1,arc,1,View_Project | View_Building | View_CurtainWall,View_Project,correct,correct,1,1
+472,fantasy_residential_building_1,arc,1,View_Space | View_BuildingElementProxy | View_Site,View_Space | View_BuildingElementProxy | View_Site,correct,correct,1,1
+474,fantasy_residential_building_1,arc,1,View_Space | View_Site | View_Roof,View_Space,wrong,wrong,0,0
+479,fantasy_residential_building_1,arc,1,View_Door | View_Site | View_Column,View_Door,correct,correct,1,1
+480,fantasy_residential_building_1,arc,1,View_Door | View_Column | View_FlowTerminal,View_Door,wrong,wrong,0,0
+482,fantasy_residential_building_1,arc,1,View_Wall | View_BuildingElementProxy | View_Grid,View_Wall,correct,correct,1,1
+485,fantasy_residential_building_1,arc,1,View_Wall | View_Plate | View_Grid,View_Wall,correct,correct,1,1
+487,fantasy_residential_building_1,arc,1,View_Wall | View_Space | View_Stair,View_Wall,wrong,wrong,0,0
+493,fantasy_residential_building_1,arc,1,View_Furniture | View_FlowTerminal | View_Covering,View_Furniture,correct,correct,1,1
+498,fantasy_residential_building_1,arc,0,View_Plate | View_BuildingElementProxy | View_Slab,View_Space,abstained,correct,0,1
+499,fantasy_residential_building_1,arc,1,View_Railing | View_OpeningElement | View_Plate,View_Railing,correct,correct,1,1
+501,fantasy_residential_building_1,arc,1,View_Slab | View_FlowTerminal | View_OpeningElement,View_Slab,wrong,wrong,0,0
+512,fzk_house,arc,1,View_Space | View_BuildingStorey | View_Slab,View_Space,correct,correct,1,1
+513,fzk_house,arc,1,View_BuildingStorey | View_Slab | View_Space,View_BuildingStorey,correct,correct,1,1
+515,fzk_house,arc,1,View_Door | View_Beam | View_Member,View_Door,correct,correct,1,1
+518,fzk_house,arc,1,View_Window | View_Annotation | View_Wall,View_Window,correct,correct,1,1
+519,fzk_house,arc,1,View_Window | View_Project | View_Annotation,View_Window,correct,correct,1,1
+520,fzk_house,arc,1,View_Window | View_OpeningElement | View_Member,View_Window,correct,correct,1,1
+521,fzk_house,arc,1,View_Wall | View_Project | View_OpeningElement,View_Wall,correct,correct,1,1
+522,fzk_house,arc,1,View_Wall | View_Building | View_OpeningElement,View_Wall,wrong,correct,0,1
+525,fzk_house,arc,1,View_Wall | View_Space | View_Project,View_Wall,correct,correct,1,1
+527,fzk_house,arc,1,View_Wall | View_Beam | View_Slab,View_Wall,correct,correct,1,1
+530,fzk_house,arc,1,View_Wall | View_Beam | View_Project,View_Wall,correct,correct,1,1
+536,fzk_house,arc,1,View_BuildingStorey | View_Space | View_Building,View_Space,correct,correct,1,1
+538,fzk_house,arc,1,View_Slab | View_Site | View_Annotation,View_Slab,correct,correct,1,1
+541,fzk_house,arc,1,View_Space | View_Project | View_Annotation,View_Space,correct,correct,1,1
+544,fzk_house,arc,0,View_Building | View_Member | View_Project,View_Beam | View_Member | View_Slab,wrong,correct,0,1
+547,fzk_house,arc,1,View_Slab | View_Space | View_Project,View_Slab,wrong,correct,0,1
+554,fzk_house,arc,1,View_Project | View_Site | View_Member,View_Project | View_Site | View_Member,correct,correct,1,1
+556,hitos,arc,1,View_Project | View_Building | View_Site,View_Building | View_Project | View_Site,wrong,correct,0,1
+557,hitos,arc,1,View_Project | View_TransportElement | View_Site,View_Project,correct,correct,1,1
+559,hitos,arc,1,View_Space | View_Ramp | View_Column,View_Space,wrong,wrong,0,0
+563,hitos,arc,1,View_Space | View_VirtualElement | View_Ramp,View_Space,correct,correct,1,1
+564,hitos,arc,1,View_BuildingStorey | View_OpeningElement | View_Ramp,View_BuildingStorey,correct,correct,1,1
+565,hitos,arc,1,View_Space | View_Annotation | View_Railing,View_Space,correct,correct,1,1
+566,hitos,arc,1,View_Door | View_Slab | View_Space,View_Door,wrong,wrong,0,0
+567,hitos,arc,1,View_Door | View_BuildingElementProxy | View_VirtualElement,View_Door,correct,correct,1,1
+568,hitos,arc,1,View_Window | View_BuildingStorey | View_FurnishingElement,View_Window,wrong,wrong,0,0
+570,hitos,arc,1,View_Wall | View_Building | View_Window,View_Wall,correct,correct,1,1
+571,hitos,arc,1,View_Wall | View_FurnishingElement | View_Building,View_Wall,wrong,wrong,0,0
+575,hitos,arc,1,View_Wall | View_Window | View_Stair,View_Wall,wrong,wrong,0,0
+579,hitos,arc,1,View_BuildingStorey | View_Space | View_Slab,View_Space,wrong,correct,0,1
+581,hitos,arc,1,View_Slab | View_BuildingElementProxy | View_Railing,View_Slab,wrong,wrong,0,0
+584,hitos,arc,1,View_FurnishingElement | View_FlowTerminal | View_TransportElement,View_FlowTerminal,wrong,wrong,0,0
+585,hitos,arc,1,View_FurnishingElement | View_Space | View_BuildingStorey,View_FurnishingElement | View_Space | View_BuildingStorey,correct,correct,1,1
+594,hitos,arc,0,View_Project | View_Building | View_VirtualElement,View_Beam | View_Column | View_Slab,wrong,correct,0,1
+598,hitos,arc,1,View_Slab | View_Annotation | View_Project,View_Slab,wrong,wrong,0,0
+599,hitos,arc,1,View_TransportElement | View_FlowTerminal | View_Slab,View_FlowTerminal,wrong,wrong,0,0
+603,hitos,arc,0,View_Project | View_BuildingElementProxy | View_TransportElement,View_FlowTerminal,wrong,correct,0,1
+609,molio,arc,1,View_Project | View_Wall | View_OpeningElement,View_Project,abstained,wrong,0,0
+610,molio,arc,1,View_Space | View_BuildingStorey | View_DistributionControlElement,View_Space,wrong,wrong,0,0
+611,molio,arc,1,View_Space | View_Footing | View_Slab,View_Space,wrong,wrong,0,0
+614,molio,arc,1,View_Space | View_DistributionControlElement | View_BuildingElementProxy,View_Space | View_DistributionControlElement | View_BuildingElementProxy,correct,correct,1,1
+616,molio,arc,1,View_Space | View_Slab | View_Roof,View_Space,abstained,abstained,0,0
+617,molio,arc,1,View_Space | View_BuildingElementPart | View_Site,View_Space,wrong,wrong,0,0
+619,molio,arc,1,View_Door | View_Stair | View_BuildingElementProxy,View_Door,correct,correct,1,1
+622,molio,arc,1,View_Window | View_Roof | View_FlowTerminal,View_Window,abstained,correct,0,1
+624,molio,arc,1,View_Wall | View_Site | View_Roof,View_Wall,correct,correct,1,1
+631,molio,arc,1,View_Wall | View_Beam | View_Column,View_Wall,abstained,correct,0,1
+634,molio,arc,1,View_Space | View_BuildingStorey | View_Project,View_BuildingStorey | View_Space,wrong,abstained,0,0
+635,molio,arc,1,View_BuildingStorey | View_Site | View_OpeningElement,View_BuildingStorey,correct,correct,1,1
+636,molio,arc,1,View_Covering | View_Footing | View_BuildingStorey,View_Covering,wrong,wrong,0,0
+639,molio,arc,0,View_FurnishingElement | View_Window | View_FlowTerminal,View_DistributionControlElement | View_FurnishingElement | View_Space,abstained,abstained,0,0
+641,molio,arc,1,View_FurnishingElement | View_Space | View_BuildingElementPart,View_FlowTerminal,correct,correct,1,1
+642,molio,arc,1,View_FurnishingElement | View_BuildingStorey | View_DistributionControlElement,View_BuildingStorey,wrong,wrong,0,0
+643,molio,arc,1,View_Stair | View_DistributionControlElement | View_Railing,View_Stair,wrong,wrong,0,0
+644,molio,arc,1,View_Slab | View_Project | View_BuildingElementProxy,View_Slab,wrong,wrong,0,0
+647,molio,arc,1,View_Space | View_Roof | View_Covering,View_Space,wrong,wrong,0,0
+651,molio,arc,1,View_Beam | View_OpeningElement | View_Slab,View_Beam,correct,correct,1,1
+653,molio,arc,1,View_Column | View_Beam | View_Project,View_Column,correct,correct,1,1
+655,molio,arc,1,View_Roof | View_BuildingElementProxy | View_Building,View_Roof,wrong,correct,0,1
+656,molio,arc,0,View_Project | View_DistributionControlElement | View_Building,View_DistributionControlElement | View_FlowTerminal,wrong,abstained,0,0
+659,molio,arc,0,View_FurnishingElement | View_Roof | View_Covering,View_FlowTerminal | View_Space,wrong,wrong,0,0
+665,samuel_macalister_sample_house,arc,0,View_Project | View_Railing | View_Slab,View_Building | View_Project | View_Site,wrong,abstained,0,0
+666,samuel_macalister_sample_house,arc,1,View_Project | View_Building | View_BuildingStorey,View_Project,wrong,correct,0,1
+668,samuel_macalister_sample_house,arc,1,View_Space | View_Member | View_CurtainWall,View_Space | View_Member | View_CurtainWall,correct,correct,1,1
+672,samuel_macalister_sample_house,arc,1,View_Space | View_SystemFurnitureElement | View_Stair,View_Space,correct,correct,1,1
+675,samuel_macalister_sample_house,arc,1,View_Door | View_Site | View_Grid,View_Door,wrong,wrong,0,0
+676,samuel_macalister_sample_house,arc,1,View_Door | View_Project | View_StairFlight,View_Door,correct,correct,1,1
+678,samuel_macalister_sample_house,arc,1,View_Window | View_LightFixture | View_Slab,View_Window,correct,correct,1,1
+679,samuel_macalister_sample_house,arc,1,View_Wall | View_Group | View_Slab,View_Wall,correct,correct,1,1
+686,samuel_macalister_sample_house,arc,1,View_Wall | View_Footing | View_Building,View_Wall | View_Footing | View_Building,correct,correct,1,1
+689,samuel_macalister_sample_house,arc,1,View_Footing | View_Furniture | View_Wall,View_Footing,wrong,wrong,0,0
+690,samuel_macalister_sample_house,arc,1,View_CurtainWall | View_Plate | View_Wall,View_CurtainWall,correct,correct,1,1
+691,samuel_macalister_sample_house,arc,1,View_Covering | View_Building | View_Railing,View_Covering,correct,correct,1,1
+693,samuel_macalister_sample_house,arc,0,View_Furniture | View_Wall | View_LightFixture,View_Furniture | View_SystemFurnitureElement,wrong,correct,0,1
+697,samuel_macalister_sample_house,arc,1,View_Space | View_BuildingStorey | View_Building,View_Space,wrong,wrong,0,0
+701,samuel_macalister_sample_house,arc,0,View_Stair | View_Furniture | View_Covering,View_Railing | View_Slab | View_Stair | View_StairFlight,wrong,wrong,0,0
+709,samuel_macalister_sample_house,arc,1,View_Column | View_Furniture | View_BuildingElementProxy,View_Column,correct,correct,1,1
+711,samuel_macalister_sample_house,arc,0,View_Roof | View_Plate | View_Railing,View_Roof | View_Slab,wrong,wrong,0,0
+715,samuel_macalister_sample_house,arc,0,View_Site | View_Building | View_Grid,View_BuildingElementProxy,abstained,abstained,0,0
+716,samuel_macalister_sample_house,arc,0,View_Roof | View_Plate | View_LightFixture,View_BuildingElementProxy,wrong,correct,0,1
+717,samuel_macalister_sample_house,mep,0,View_DistributionSystem | View_Project | View_Building,View_AirTerminal | View_Boiler | View_CableCarrierFitting | View_CableCarrierSegment | View_Damper | View_DistributionChamberElement | View_DistributionCircuit | View_DistributionPort | View_DistributionSystem | View_DuctFitting | View_DuctSegment | View_ElectricDistributionBoard | View_FlowSegment | View_LightFixture | View_Outlet | View_PipeFitting | View_PipeSegment | View_ProtectiveDevice | View_SanitaryTerminal | View_Sensor | View_SolarDevice | View_SpaceHeater | View_SwitchingDevice | View_UnitaryEquipment | View_Valve,wrong,abstained,0,0
+719,samuel_macalister_sample_house,mep,1,View_PipeSegment | View_CableCarrierFitting | View_Damper,View_PipeSegment,correct,correct,1,1
+722,samuel_macalister_sample_house,mep,1,View_SanitaryTerminal | View_Project | View_Building,View_SanitaryTerminal,correct,correct,1,1
+723,samuel_macalister_sample_house,mep,0,View_DistributionSystem | View_SolarDevice | View_Building,View_AirTerminal | View_Damper | View_DuctFitting | View_DuctSegment | View_FlowSegment,wrong,wrong,0,0
+724,samuel_macalister_sample_house,mep,0,View_DistributionSystem | View_Project | View_DistributionChamberElement,View_CableCarrierFitting | View_CableCarrierSegment | View_ElectricDistributionBoard | View_LightFixture | View_Outlet | View_ProtectiveDevice | View_SwitchingDevice,wrong,correct,0,1
+725,samuel_macalister_sample_house,mep,0,View_SolarDevice | View_DistributionCircuit | View_SpaceHeater,View_BuildingElementProxy | View_SolarDevice,wrong,correct,0,1
+729,samuel_macalister_sample_house,mep,0,View_DistributionSystem | View_UnitaryEquipment | View_Boiler,View_Boiler | View_FlowSegment | View_Sensor | View_SpaceHeater | View_Valve,wrong,wrong,0,0
+730,samuel_macalister_sample_house,mep,0,View_BuildingStorey | View_DistributionSystem | View_Project,View_AirTerminal | View_Boiler | View_CableCarrierFitting | View_CableCarrierSegment | View_Damper | View_DistributionChamberElement | View_DuctFitting | View_DuctSegment | View_ElectricDistributionBoard | View_FlowSegment | View_LightFixture | View_Outlet | View_PipeFitting | View_PipeSegment | View_ProtectiveDevice | View_SanitaryTerminal | View_Sensor | View_SolarDevice | View_SpaceHeater | View_SwitchingDevice | View_UnitaryEquipment | View_Valve,wrong,abstained,0,0
+731,samuel_macalister_sample_house,mep,0,View_PipeFitting | View_SwitchingDevice | View_Building,View_PipeFitting | View_PipeSegment,wrong,wrong,0,0
+733,samuel_macalister_sample_house,mep,0,View_BuildingStorey | View_DistributionSystem | View_Building,View_PipeFitting | View_PipeSegment,wrong,wrong,0,0
+734,samuel_macalister_sample_house,mep,1,View_Valve | View_BuildingStorey | View_Project,View_Valve,correct,correct,1,1
+736,samuel_macalister_sample_house,mep,1,View_UnitaryEquipment | View_Project | View_FlowSegment,View_UnitaryEquipment,correct,correct,1,1
+737,samuel_macalister_sample_house,mep,1,View_BuildingElementProxy | View_Site | View_ElectricDistributionBoard,View_BuildingElementProxy,correct,correct,1,1
+739,schependomlaan,arc,0,View_Project | View_BuildingElementPart | View_Slab,View_Building | View_Project | View_Site,wrong,wrong,0,0
+740,schependomlaan,arc,0,View_Project | View_Building | View_Member,View_Beam | View_BuildingElementPart | View_BuildingElementProxy | View_BuildingStorey | View_Column | View_Covering | View_Door | View_Member | View_Railing | View_Slab | View_Stair | View_Wall | View_Window,wrong,abstained,0,0
+741,schependomlaan,arc,1,View_Project | View_Member | View_Building,View_BuildingElementProxy | View_Project,abstained,abstained,0,0
+748,schependomlaan,arc,1,View_Door | View_Building | View_Column,View_Door,wrong,wrong,0,0
+749,schependomlaan,arc,1,View_Door | View_Member | View_Stair,View_Door,wrong,wrong,0,0
+750,schependomlaan,arc,1,View_Door | View_Column | View_Project,View_Door,correct,correct,1,1
+752,schependomlaan,arc,1,View_Window | View_Wall | View_Task,View_Window,wrong,wrong,0,0
+755,schependomlaan,arc,1,View_Wall | View_Window | View_Column,View_Wall,wrong,correct,0,1
+757,schependomlaan,arc,1,View_Wall | View_BuildingElementPart | View_Task,View_Wall,correct,correct,1,1
+758,schependomlaan,arc,1,View_Wall | View_Covering | View_Stair,View_Wall,correct,correct,1,1
+759,schependomlaan,arc,1,View_Wall | View_Railing | View_WorkSchedule,View_Wall,wrong,wrong,0,0
+765,schependomlaan,arc,1,View_Covering | View_Window | View_BuildingElementPart,View_Covering,correct,correct,1,1
+769,schependomlaan,arc,1,View_Stair | View_Railing | View_WorkPlan,View_Stair,wrong,wrong,0,0
+771,schependomlaan,arc,1,View_Railing | View_BuildingElementProxy | View_BuildingElementPart,View_Railing,correct,correct,1,1
+774,schependomlaan,arc,1,View_Door | View_Window | View_BuildingStorey,View_Door,wrong,wrong,0,0
+778,schependomlaan,arc,1,View_BuildingElementProxy | View_Project | View_Building,View_BuildingElementProxy,wrong,wrong,0,0
+780,schependomlaan,arc,1,View_Column | View_Wall | View_Door,View_Column,wrong,correct,0,1
+782,schependomlaan,arc,1,View_Slab | View_ScheduleTimeControl | View_BuildingElementPart,View_Slab,correct,correct,1,1
+785,schependomlaan,arc,0,View_Project | View_Building | View_WorkSchedule,View_BuildingElementProxy,wrong,wrong,0,0
+792,sixty5,arc,1,View_BuildingStorey | View_FlowTerminal | View_Window,View_BuildingStorey,wrong,wrong,0,0
+812,sixty5,arc,1,View_BuildingStorey | View_DiscreteAccessory | View_DistributionControlElement,View_BuildingStorey,wrong,wrong,0,0
+813,sixty5,arc,1,View_BuildingStorey | View_Wall | View_DistributionControlElement,View_BuildingStorey,wrong,wrong,0,0
+815,sixty5,arc,1,View_Door | View_Beam | View_Covering,View_Door,wrong,wrong,0,0
+818,sixty5,arc,0,View_OpeningElement | View_Railing | View_BuildingStorey,View_Window,wrong,correct,0,1
+824,sixty5,arc,1,View_Wall | View_Door | View_Grid,View_Wall,wrong,wrong,0,0
+825,sixty5,arc,1,View_Wall | View_Slab | View_Stair,View_Wall,wrong,wrong,0,0
+826,sixty5,arc,1,View_Wall | View_Beam | View_Grid,View_Wall,wrong,wrong,0,0
+827,sixty5,arc,1,View_Wall | View_BuildingElementProxy | View_Beam,View_Wall,correct,correct,1,1
+831,sixty5,arc,1,View_BuildingStorey | View_FurnishingElement | View_DistributionControlElement,View_BuildingStorey,correct,correct,1,1
+833,sixty5,arc,1,View_Covering | View_Stair | View_BuildingStorey,View_Covering,wrong,wrong,0,0
+836,sixty5,arc,1,View_Railing | View_Beam | View_DiscreteAccessory,View_Railing,wrong,wrong,0,0
+840,sixty5,electrical,0,View_DistributionControlElement | View_ElectricDistributionPoint | View_System,View_BuildingElementProxy | View_DistributionControlElement | View_DistributionPort | View_ElectricDistributionPoint | View_FlowFitting | View_FlowSegment | View_FlowTerminal | View_System,wrong,wrong,0,0
+842,sixty5,electrical,0,View_ElectricDistributionPoint | View_DistributionControlElement | View_BuildingElementProxy,View_BuildingElementProxy | View_DistributionControlElement | View_ElectricDistributionPoint | View_FlowFitting | View_FlowSegment | View_FlowTerminal,wrong,wrong,0,0
+845,sixty5,electrical,1,View_System | View_FlowSegment | View_FlowFitting,View_FlowFitting | View_FlowSegment,wrong,wrong,0,0
+848,sixty5,electrical,0,View_FlowFitting | View_DistributionControlElement | View_Building,View_BuildingElementProxy | View_FlowFitting,wrong,wrong,0,0
+849,sixty5,electrical,1,View_FlowFitting | View_Building | View_DistributionPort,View_Building | View_DistributionPort | View_FlowFitting,wrong,wrong,0,0
+850,sixty5,electrical,1,View_FlowSegment | View_System | View_Group,View_FlowFitting | View_FlowSegment,wrong,wrong,0,0
+852,sixty5,electrical,1,View_DistributionPort | View_DistributionControlElement | View_ElectricDistributionPoint,View_DistributionPort,wrong,wrong,0,0
+855,sixty5,electrical,0,View_ElectricDistributionPoint | View_DistributionControlElement | View_Project,View_BuildingElementProxy | View_DistributionControlElement | View_ElectricDistributionPoint | View_FlowFitting | View_FlowSegment | View_FlowTerminal,wrong,wrong,0,0
+856,sixty5,plumbing,1,View_System | View_Grid | View_BuildingElementProxy,View_System,wrong,wrong,0,0
+857,sixty5,plumbing,0,View_System | View_Group | View_Project,View_BuildingElementProxy | View_DistributionPort | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowTerminal,wrong,wrong,0,0
+858,sixty5,plumbing,1,View_FlowSegment | View_System | View_FlowMovingDevice,View_FlowSegment,wrong,wrong,0,0
+859,sixty5,plumbing,1,View_FlowMovingDevice | View_FlowTerminal | View_FlowController,View_FlowMovingDevice,correct,correct,1,1
+860,sixty5,plumbing,1,View_FlowSegment | View_BuildingStorey | View_Group,View_BuildingStorey | View_FlowSegment,correct,correct,1,1
+861,sixty5,plumbing,1,View_FlowController | View_FlowSegment | View_FlowMovingDevice,View_FlowController,correct,correct,1,1
+862,sixty5,plumbing,1,View_FlowSegment | View_Grid | View_System,View_FlowSegment,correct,correct,1,1
+864,sixty5,plumbing,1,View_FlowFitting | View_FlowTerminal | View_FlowController,View_FlowFitting,correct,correct,1,1
+865,sixty5,plumbing,1,View_FlowTerminal | View_Site | View_BuildingStorey,View_FlowTerminal,wrong,wrong,0,0
+872,sixty5,plumbing,1,View_FlowSegment | View_FlowFitting | View_System,View_FlowSegment,wrong,correct,0,1
+873,sixty5,plumbing,0,View_System | View_FlowSegment | View_FlowFitting,View_BuildingElementProxy | View_DistributionPort | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowTerminal,abstained,wrong,0,0
+875,sixty5,str,1,View_Column | View_BuildingElementProxy | View_Site,View_Column,correct,correct,1,1
+876,sixty5,str,1,View_Slab | View_Project | View_Footing,View_Slab,correct,correct,1,1
+877,sixty5,str,1,View_Footing | View_Wall | View_Site,View_Footing | View_Pile,correct,correct,1,1
+881,sixty5,str,1,View_Beam | View_Wall | View_Grid,View_Beam,correct,correct,1,1
+883,sixty5,str,1,View_Beam | View_Column | View_BuildingStorey,View_Beam,wrong,wrong,0,0
+885,sixty5,ventilation,1,View_System | View_BuildingElementProxy | View_BuildingStorey,View_System,wrong,wrong,0,0
+888,sixty5,ventilation,1,View_System | View_Covering | View_Group,View_System,error,error,0,0
+891,sixty5,ventilation,1,View_FlowSegment | View_System | View_BuildingElementProxy,View_BuildingElementProxy | View_FlowSegment,wrong,wrong,0,0
+892,sixty5,ventilation,1,View_FlowSegment | View_FlowController | View_System,View_FlowSegment,wrong,wrong,0,0
+893,sixty5,ventilation,1,View_FlowSegment | View_System | View_BuildingElementProxy,View_FlowSegment,error,error,0,0
+894,sixty5,ventilation,1,View_FlowFitting | View_BuildingStorey | View_FlowSegment,View_FlowFitting,wrong,wrong,0,0
+898,sixty5,ventilation,1,View_FlowController | View_Building | View_Site,View_FlowController,wrong,wrong,0,0
+899,sixty5,ventilation,1,View_System | View_FlowController | View_FlowTerminal,View_BuildingElementProxy,wrong,correct,0,1
+900,sixty5,ventilation,1,View_System | View_FlowController | View_FlowTerminal,View_FlowController,wrong,wrong,0,0
+901,sixty5,ventilation,1,View_FlowSegment | View_Covering | View_Building,View_Covering,wrong,wrong,0,0
+902,sixty5,ventilation,0,View_System | View_FlowTerminal | View_FlowSegment,View_BuildingElementProxy | View_FlowController,wrong,wrong,0,0
+905,smiley_west,arc,0,View_Project | View_Building | View_Column,View_Building | View_BuildingStorey | View_Project | View_Site | View_Space,abstained,wrong,0,0
+907,smiley_west,arc,1,View_Project | View_Slab | View_Railing,View_Project | View_Slab | View_Railing,correct,correct,1,1
+909,smiley_west,arc,1,View_Space | View_Window | View_Site,View_Space,wrong,wrong,0,0
+914,smiley_west,arc,1,View_Door | View_Window | View_Railing,View_Door,correct,correct,1,1
+915,smiley_west,arc,1,View_Window | View_Slab | View_Project,View_Window | View_Slab | View_Project,correct,correct,1,1
+917,smiley_west,arc,1,View_Wall | View_Site | View_Stair,View_Wall,wrong,wrong,0,0
+918,smiley_west,arc,1,View_Wall | View_Window | View_VirtualElement,View_Wall,wrong,wrong,0,0
+922,smiley_west,arc,1,View_BuildingStorey | View_Building | View_Space,View_BuildingStorey,wrong,wrong,0,0
+925,smiley_west,arc,1,View_Slab | View_Wall | View_Project,View_Slab,wrong,wrong,0,0
+927,smiley_west,arc,1,View_Slab | View_Stair | View_BuildingStorey,View_BuildingStorey | View_Slab,correct,correct,1,1
+932,smiley_west,arc,1,View_Project | View_Slab | View_OpeningElement,View_Slab,wrong,wrong,0,0
+933,smiley_west,arc,1,View_Stair | View_Building | View_Column,View_Stair,wrong,wrong,0,0
+935,smiley_west,arc,0,View_Project | View_Building | View_Beam,View_Beam | View_Column | View_Slab | View_Wall,wrong,wrong,0,0
+936,smiley_west,arc,1,View_Beam | View_Project | View_VirtualElement,View_Beam,correct,correct,1,1
+949,wbdg_office,arc,1,View_Space | View_Slab | View_BuildingStorey,View_Space,wrong,correct,0,1
+951,wbdg_office,arc,1,View_Space | View_BuildingStorey | View_Wall,View_BuildingStorey | View_Space,correct,correct,1,1
+952,wbdg_office,arc,1,View_Space | View_Site | View_Door,View_Space,correct,correct,1,1
+953,wbdg_office,arc,1,View_Door | View_OpeningElement | View_Building,View_Door,correct,correct,1,1
+954,wbdg_office,arc,1,View_Window | View_Covering | View_Stair,View_Window,correct,correct,1,1
+958,wbdg_office,arc,1,View_BuildingStorey | View_Space | View_Slab,View_BuildingStorey | View_Space | View_Slab,correct,correct,1,1
+959,wbdg_office,arc,1,View_BuildingStorey | View_Project | View_OpeningElement,View_BuildingStorey,correct,correct,1,1
+961,wbdg_office,arc,1,View_Wall | View_Site | View_Covering,View_Wall,correct,correct,1,1
+965,wbdg_office,arc,1,View_Wall | View_Covering | View_Door,View_Wall,correct,correct,1,1
+970,wbdg_office,arc,1,View_Door | View_Railing | View_BuildingStorey,View_Door,correct,correct,1,1
+975,wbdg_office,arc,1,View_Space | View_BuildingStorey | View_Railing,View_Space,correct,correct,1,1
+981,wbdg_office,mep,0,View_BuildingStorey | View_FlowFitting | View_FlowSegment,View_EnergyConversionDevice | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowStorageDevice | View_FlowTerminal,wrong,wrong,0,0
+983,wbdg_office,mep,0,View_BuildingStorey | View_FlowTerminal | View_Building,View_EnergyConversionDevice | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowStorageDevice | View_FlowTerminal,wrong,wrong,0,0
+984,wbdg_office,mep,0,View_Project | View_FlowSegment | View_FlowTerminal,View_EnergyConversionDevice | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowStorageDevice | View_FlowTerminal,wrong,correct,0,1
+985,wbdg_office,mep,1,View_BuildingStorey | View_Space | View_FlowTerminal,View_BuildingStorey | View_FlowTerminal | View_Space,wrong,wrong,0,0
+986,wbdg_office,mep,1,View_FlowController | View_EnergyConversionDevice | View_BuildingStorey,View_FlowController,wrong,wrong,0,0
+987,wbdg_office,mep,1,View_FlowMovingDevice | View_FlowSegment | View_Building,View_FlowMovingDevice,wrong,wrong,0,0
+988,wbdg_office,mep,0,View_Project | View_FlowSegment | View_EnergyConversionDevice,View_EnergyConversionDevice | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowStorageDevice | View_FlowTerminal,wrong,wrong,0,0
+989,wbdg_office,mep,1,View_FlowSegment | View_FlowStorageDevice | View_BuildingStorey,View_FlowSegment,wrong,wrong,0,0
+990,wbdg_office,mep,1,View_FlowSegment | View_EnergyConversionDevice | View_FlowMovingDevice,View_FlowSegment,wrong,wrong,0,0
+994,wbdg_office,mep,1,View_FlowTerminal | View_BuildingStorey | View_FlowStorageDevice,View_FlowTerminal,error,error,0,0
+996,wbdg_office,mep,1,View_FlowStorageDevice | View_EnergyConversionDevice | View_BuildingStorey,View_FlowStorageDevice,correct,correct,1,1
+997,wbdg_office,mep,0,View_FlowController | View_Project | View_FlowSegment,View_EnergyConversionDevice | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowStorageDevice | View_FlowTerminal,wrong,wrong,0,0
+998,wbdg_office,mep,1,View_EnergyConversionDevice | View_FlowMovingDevice | View_FlowTerminal,View_EnergyConversionDevice,wrong,wrong,0,0
+999,wbdg_office,mep,0,View_EnergyConversionDevice | View_FlowMovingDevice | View_FlowSegment,View_EnergyConversionDevice | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowStorageDevice | View_FlowTerminal,wrong,wrong,0,0
+1000,wbdg_office,mep,1,View_FlowMovingDevice | View_EnergyConversionDevice | View_BuildingStorey,View_EnergyConversionDevice | View_FlowMovingDevice,wrong,wrong,0,0
+1001,wbdg_office,mep,1,View_FlowTerminal | View_EnergyConversionDevice | View_Building,View_FlowTerminal,wrong,wrong,0,0
+1003,wbdg_office,mep,1,View_FlowSegment | View_FlowFitting | View_Project,View_FlowSegment | View_FlowFitting | View_Project,correct,correct,1,1
+1004,wbdg_office,mep,1,View_FlowSegment | View_Space | View_Building,View_FlowSegment,wrong,wrong,0,0
+1010,wbdg_office,mep,1,View_EnergyConversionDevice | View_FlowTerminal | View_Building,View_EnergyConversionDevice | View_FlowTerminal,wrong,wrong,0,0
+1012,wbdg_office,mep,1,View_EnergyConversionDevice | View_FlowTerminal | View_Space,View_FlowTerminal,wrong,wrong,0,0
+1013,wbdg_office,mep,1,View_EnergyConversionDevice | View_FlowFitting | View_FlowTerminal,View_FlowTerminal,wrong,wrong,0,0
+1016,wbdg_office,mep,0,View_Building | View_Project | View_FlowTerminal,View_EnergyConversionDevice | View_FlowController | View_FlowFitting | View_FlowMovingDevice | View_FlowSegment | View_FlowStorageDevice | View_FlowTerminal,abstained,abstained,0,0
+1017,wbdg_office,str,1,View_Slab | View_Project | View_Site,View_Slab,correct,correct,1,1
+1020,wbdg_office,str,1,View_Column | View_Site | View_Footing,View_Column,correct,correct,1,1
+1022,wbdg_office,str,1,View_Beam | View_Roof | View_OpeningElement,View_Beam,wrong,wrong,0,0
+1023,wbdg_office,str,0,View_Footing | View_Slab | View_Site,View_Footing | View_Wall,wrong,wrong,0,0
+1025,wbdg_office,str,0,View_Project | View_Building | View_BuildingStorey,View_Column,abstained,wrong,0,0
+1026,wbdg_office,str,1,View_Beam | View_Roof | View_Footing,View_Beam,wrong,wrong,0,0
