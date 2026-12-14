@@ -77,7 +77,6 @@ for field in ("top3_covered", "top3_correct", "oracle_correct"):
 | Model | Gemma 4 31B IT, Q5_K_M GGUF, shared by the Router, SQL Generator and Answer Generator |
 | Runtime | Windows 11, Python 3.12.14, SQLite 3.53.1, IfcOpenShell 0.8.5, llama.cpp server build `b1-161755f29` |
 | Hardware | Intel Core Ultra 9 285, 64 GB RAM, NVIDIA GeForce RTX 5090 with 32 GB VRAM, driver 610.60 |
-| Generation | Temperature 0, seed 20261017, reasoning disabled, 65,536-token context, 2,048 SQL output tokens, 8,192 answer output tokens |
 | SQL execution | Read-only SQLite, 30-second timeout, up to 2,000 rows |
 | Evaluation | Gemini Batch API, `gemini-3.1-pro-preview`, provider-default temperature. The judge received the category, question, reference answer and generated answer. |
 
