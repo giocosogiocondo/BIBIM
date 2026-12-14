@@ -82,6 +82,4 @@ for field in ("top3_covered", "top3_correct", "oracle_correct"):
 
 The study used `google_gemma-4-31B-it-Q5_K_M.gguf` (SHA-256 `9f6882d4780880c96f2292c7daf5d5f18fa7e3678cecc47fc22649e93ce6f693`). The [context ablation script](run_context_ablation.py) runs the three Dynamic Context configurations on prepared inputs. The published CSVs do not include separate judgments for those three runs.
 
-**Version notes.** For the main evaluation, we rejudged 17 test answers when updating from v2.0.3 to v2.0.5. Q999 also required a new response because the question changed. The mean latency in the main CSV is 14.53 s with that replacement. The original 514-question timing run averaged 14.52 s. The Oracle column combines judgments from the original and revised evaluations. Use the paired file to check the reported counts rather than treating it as a full v2.0.5 re-evaluation of every Oracle answer.
-
 **Dataset credit.** IFC-Bench questions and reference answers © 2025 Sylvain Hellin, Technical University of Munich, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). We selected the official test split, reorganized the fields and added model outputs and evaluation results. The IFC model files remain subject to their individual licenses.
