@@ -36,7 +36,7 @@ We evaluated BIBIM on the [IFC-Bench v2 dataset on Hugging Face](https://hugging
 | [main_514.csv](results/main_514.csv) | All 514 test questions | Question, reference answer, selected View groups, generated SQL, execution status, SQL input tokens, final answer, judgment, four criterion ratings, judge rationale, latency and evidence scope |
 | [oracle_377.csv](results/oracle_377.csv) | 377 questions answerable through the semantic Views | Top-3 coverage, View groups and paired final-answer verdicts for Top-3 and revised Oracle selection (Table 11) |
 
-**Main evaluation.** Final-answer accuracy was **231/514 (44.94%)**. All four criteria had to be rated Yes. The denominator includes 229 incorrect answers, 47 abstentions and 7 generation errors. SQL executed on 486 questions, including one truncated result. Execution success alone does not establish answer correctness.
+**Main evaluation.** Final-answer accuracy was **231/514 (44.94%)**. All four criteria had to be rated Yes. The denominator includes 229 incorrect answers, 47 abstentions and 7 generation errors. SQL executed on 486 questions, including one truncated result.
 
 **View selection.** The Router covered 326/377 questions (86.47%). Top-3 yielded 182/377 correct answers (48.28%). The revised Oracle condition yielded 217/377 (57.56%). For 22 questions where Top-3 succeeded and the initial Oracle configuration failed, the repeat evaluation used the Top-3 View groups. This post hoc comparison uses prior outcomes to revise the View sets. The paired CSV supports recounting the reported results. It contains no separate SQL or judge logs for the repeat runs.
 
