@@ -27,7 +27,7 @@ Copy the two JSON examples in `configs/` to `backend.local.json` and `pipeline.l
 
 ## IFC-Bench v2 evaluation
 
-We evaluated BIBIM on the [IFC-Bench v2 dataset on Hugging Face](https://huggingface.co/datasets/sylvainHellin/ifc-bench). The [questions folder](https://huggingface.co/datasets/sylvainHellin/ifc-bench/tree/main/questions) contains `ifc-bench-v2.csv` and `eval-split-hellin2026.csv`. Join the files on `id` and select `split == "test"` to obtain the 514 questions across 31 IFC models and 19 projects. The main results use the [v2.0.5 reference answers](https://huggingface.co/datasets/sylvainHellin/ifc-bench/blob/main/docs/CHANGELOG.md).
+We evaluated BIBIM on the split tset of; [IFC-Bench v2 dataset on Hugging Face](https://huggingface.co/datasets/sylvainHellin/ifc-bench). Models and questions could be found here
 
 ### Question-level results
 
@@ -38,36 +38,6 @@ We evaluated BIBIM on the [IFC-Bench v2 dataset on Hugging Face](https://hugging
 
 **Main evaluation.** Final-answer accuracy was **231/514 (44.94%)**. All four criteria had to be rated Yes. The denominator includes 229 incorrect answers, 47 abstentions and 7 generation errors. SQL executed on 486 questions, including one truncated result.
 
-**View selection.** The Router covered 326/377 questions (86.47%). Top-3 yielded 182/377 correct answers (48.28%). The revised Oracle condition yielded 217/377 (57.56%). For 22 questions where Top-3 succeeded and the initial Oracle configuration failed, the repeat evaluation used the Top-3 View groups. This post hoc comparison uses prior outcomes to revise the View sets. The paired CSV supports recounting the reported results. It contains no separate SQL or judge logs for the repeat runs.
-
-### Recalculate the counts
-
-Run this Python snippet from the repository root. It requires only the standard library.
-
-```python
-import csv
-from pathlib import Path
-
-def load(filename):
-    with (Path("results") / filename).open(encoding="utf-8-sig", newline="") as f:
-        rows = list(csv.DictReader(f))
-    by_id = {row["id"]: row for row in rows}
-    assert len(rows) == len(by_id)
-    return by_id
-
-main = load("main_514.csv")
-paired = load("oracle_377.csv")
-assert len(main) == 514 and len(paired) == 377
-assert set(paired) == {i for i, row in main.items() if row["evidence_scope"] == "view"}
-assert all(main[i]["verdict"] == row["top3_verdict"] for i, row in paired.items())
-
-correct = sum(row["verdict"] == "correct" for row in main.values())
-executed = sum(row["sql_status"] in {"ok", "result_truncated"} for row in main.values())
-print(f"Accuracy {correct}/{len(main)} ({correct / len(main):.2%}), SQL executed {executed}")
-for field in ("top3_covered", "top3_correct", "oracle_correct"):
-    count = sum(int(row[field]) for row in paired.values())
-    print(f"{field} {count}/{len(paired)} ({count / len(paired):.2%})")
-```
 
 ### Experimental settings
 
